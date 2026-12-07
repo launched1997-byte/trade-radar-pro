@@ -1,183 +1,38 @@
 {
-  "updated_at": "2026-12-04 22:10:01",
+  "updated_at": "2026-12-07 17:37:01",
   "timezone": "Asia/Shanghai",
   "market": {
     "stock_count": 3016,
-    "limit_up": 31,
-    "limit_down": 76,
-    "avg_pct": -3.35,
-    "total_amount": 112598205.0
+    "limit_up": 46,
+    "limit_down": 45,
+    "avg_pct": -0.54,
+    "total_amount": 91258456.0
   },
   "radar": {
     "lianban": [
       {
-        "code": "002226",
-        "name": "江南化工",
-        "price": 7.46,
-        "pct": 10.03,
-        "amount": 142299.0,
-        "turnover": 0.0,
-        "score": 60,
-        "tags": [
-          "连板2",
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 2.69,
-        "near_high": 1.0
-      },
-      {
-        "code": "600198",
-        "name": "大唐电信",
-        "price": 8.01,
-        "pct": 10.03,
-        "amount": 71684.0,
-        "turnover": 0.0,
-        "score": 60,
-        "tags": [
-          "连板3",
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 5.14,
-        "near_high": 0.983
-      },
-      {
         "code": "000536",
         "name": "华映科技",
-        "price": 3.97,
-        "pct": 9.97,
-        "amount": 185867.0,
+        "price": 4.37,
+        "pct": 10.08,
+        "amount": 141674.0,
         "turnover": 0.0,
-        "score": 59,
+        "score": 60,
         "tags": [
-          "连板3",
+          "连板4",
           "二波启动",
           "主升趋势",
           "放量突破"
         ],
-        "volume_ratio": 6.37,
-        "near_high": 1.0
-      },
-      {
-        "code": "002268",
-        "name": "电科网安",
-        "price": 16.91,
-        "pct": 10.02,
-        "amount": 26953.0,
-        "turnover": 0.0,
-        "score": 48,
-        "tags": [
-          "连板2",
-          "二波启动",
-          "主升趋势"
-        ],
-        "volume_ratio": 1.15,
+        "volume_ratio": 3.5,
         "near_high": 1.0
       },
       {
         "code": "000555",
         "name": "神州信息",
-        "price": 11.8,
-        "pct": 9.97,
-        "amount": 20811.0,
-        "turnover": 0.0,
-        "score": 47,
-        "tags": [
-          "连板2",
-          "二波启动"
-        ],
-        "volume_ratio": 0.93,
-        "near_high": 1.0
-      },
-      {
-        "code": "603232",
-        "name": "格尔软件",
-        "price": 19.37,
-        "pct": 9.99,
-        "amount": 13581.0,
-        "turnover": 0.0,
-        "score": 46,
-        "tags": [
-          "连板3",
-          "二波启动"
-        ],
-        "volume_ratio": 0.71,
-        "near_high": 1.0
-      },
-      {
-        "code": "603169",
-        "name": "兰石重装",
-        "price": 5.7,
-        "pct": 10.04,
-        "amount": 45447.0,
-        "turnover": 0.0,
-        "score": 43,
-        "tags": [
-          "连板2",
-          "二波启动"
-        ],
-        "volume_ratio": 5.27,
-        "near_high": 0.848
-      },
-      {
-        "code": "000545",
-        "name": "金浦钛业",
-        "price": 2.2,
+        "price": 12.98,
         "pct": 10.0,
-        "amount": 25020.0,
-        "turnover": 0.0,
-        "score": 40,
-        "tags": [
-          "连板2",
-          "二波启动"
-        ],
-        "volume_ratio": 1.96,
-        "near_high": 0.936
-      }
-    ],
-    "second_wave": [
-      {
-        "code": "002226",
-        "name": "江南化工",
-        "price": 7.46,
-        "pct": 10.03,
-        "amount": 142299.0,
-        "turnover": 0.0,
-        "score": 60,
-        "tags": [
-          "连板2",
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 2.69,
-        "near_high": 1.0
-      },
-      {
-        "code": "600895",
-        "name": "张江高科",
-        "price": 31.42,
-        "pct": 10.01,
-        "amount": 408968.0,
-        "turnover": 0.0,
-        "score": 60,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 3.34,
-        "near_high": 1.0
-      },
-      {
-        "code": "600198",
-        "name": "大唐电信",
-        "price": 8.01,
-        "pct": 10.03,
-        "amount": 71684.0,
+        "amount": 68158.0,
         "turnover": 0.0,
         "score": 60,
         "tags": [
@@ -186,1233 +41,1833 @@
           "主升趋势",
           "放量突破"
         ],
-        "volume_ratio": 5.14,
-        "near_high": 0.983
-      },
-      {
-        "code": "600839",
-        "name": "四川长虹",
-        "price": 8.6,
-        "pct": 9.97,
-        "amount": 621547.0,
-        "turnover": 0.0,
-        "score": 59,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 2.68,
+        "volume_ratio": 2.49,
         "near_high": 1.0
-      },
-      {
-        "code": "000536",
-        "name": "华映科技",
-        "price": 3.97,
-        "pct": 9.97,
-        "amount": 185867.0,
-        "turnover": 0.0,
-        "score": 59,
-        "tags": [
-          "连板3",
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 6.37,
-        "near_high": 1.0
-      },
-      {
-        "code": "000158",
-        "name": "常山北明",
-        "price": 24.19,
-        "pct": 8.18,
-        "amount": 1208980.0,
-        "turnover": 0.0,
-        "score": 58,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 5.01,
-        "near_high": 1.0
-      },
-      {
-        "code": "600410",
-        "name": "华胜天成",
-        "price": 27.5,
-        "pct": 10.0,
-        "amount": 1149299.0,
-        "turnover": 0.0,
-        "score": 56,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 1.68,
-        "near_high": 1.0
-      },
-      {
-        "code": "600381",
-        "name": "青海春天",
-        "price": 5.43,
-        "pct": 6.47,
-        "amount": 26954.0,
-        "turnover": 0.0,
-        "score": 56,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 4.1,
-        "near_high": 1.0
-      },
-      {
-        "code": "000409",
-        "name": "云鼎科技",
-        "price": 10.48,
-        "pct": 4.8,
-        "amount": 76254.0,
-        "turnover": 0.0,
-        "score": 54,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 4.47,
-        "near_high": 1.0
-      },
-      {
-        "code": "000066",
-        "name": "中国长城",
-        "price": 14.17,
-        "pct": 10.02,
-        "amount": 335670.0,
-        "turnover": 0.0,
-        "score": 52,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 2.39,
-        "near_high": 0.893
-      },
-      {
-        "code": "003029",
-        "name": "吉大正元",
-        "price": 21.88,
-        "pct": 6.78,
-        "amount": 110402.0,
-        "turnover": 0.0,
-        "score": 49,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 3.52,
-        "near_high": 0.822
       },
       {
         "code": "002268",
         "name": "电科网安",
-        "price": 16.91,
-        "pct": 10.02,
-        "amount": 26953.0,
+        "price": 18.6,
+        "pct": 9.99,
+        "amount": 298860.0,
         "turnover": 0.0,
-        "score": 48,
+        "score": 59,
+        "tags": [
+          "连板3",
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 7.54,
+        "near_high": 1.0
+      },
+      {
+        "code": "000521",
+        "name": "长虹美菱",
+        "price": 5.52,
+        "pct": 9.96,
+        "amount": 62456.0,
+        "turnover": 0.0,
+        "score": 56,
         "tags": [
           "连板2",
           "二波启动",
-          "主升趋势"
+          "主升趋势",
+          "放量突破"
         ],
-        "volume_ratio": 1.15,
-        "near_high": 1.0
-      },
-      {
-        "code": "003040",
-        "name": "楚天龙",
-        "price": 14.35,
-        "pct": 5.05,
-        "amount": 185011.0,
-        "turnover": 0.0,
-        "score": 48,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 3.96,
-        "near_high": 0.625
-      },
-      {
-        "code": "000555",
-        "name": "神州信息",
-        "price": 11.8,
-        "pct": 9.97,
-        "amount": 20811.0,
-        "turnover": 0.0,
-        "score": 47,
-        "tags": [
-          "连板2",
-          "二波启动"
-        ],
-        "volume_ratio": 0.93,
-        "near_high": 1.0
-      },
-      {
-        "code": "600571",
-        "name": "信雅达",
-        "price": 10.69,
-        "pct": 9.98,
-        "amount": 68125.0,
-        "turnover": 0.0,
-        "score": 46,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 5.06,
-        "near_high": 0.964
-      },
-      {
-        "code": "603232",
-        "name": "格尔软件",
-        "price": 19.37,
-        "pct": 9.99,
-        "amount": 13581.0,
-        "turnover": 0.0,
-        "score": 46,
-        "tags": [
-          "连板3",
-          "二波启动"
-        ],
-        "volume_ratio": 0.71,
+        "volume_ratio": 1.63,
         "near_high": 1.0
       },
       {
         "code": "603919",
         "name": "金徽酒",
-        "price": 17.2,
-        "pct": 9.97,
-        "amount": 36825.0,
-        "turnover": 0.0,
-        "score": 46,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 2.61,
-        "near_high": 0.964
-      },
-      {
-        "code": "000521",
-        "name": "长虹美菱",
-        "price": 5.02,
-        "pct": 10.09,
-        "amount": 15716.0,
-        "turnover": 0.0,
-        "score": 45,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 0.5,
-        "near_high": 1.0
-      },
-      {
-        "code": "002774",
-        "name": "快意电梯",
-        "price": 17.1,
-        "pct": 5.56,
-        "amount": 29190.0,
-        "turnover": 0.0,
-        "score": 45,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 1.73,
-        "near_high": 0.898
-      },
-      {
-        "code": "600171",
-        "name": "上海贝岭",
-        "price": 21.63,
-        "pct": 10.02,
-        "amount": 71310.0,
-        "turnover": 0.0,
-        "score": 43,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 2.89,
-        "near_high": 0.932
-      },
-      {
-        "code": "600120",
-        "name": "浙江东方",
-        "price": 4.6,
-        "pct": 10.05,
-        "amount": 113846.0,
-        "turnover": 0.0,
-        "score": 43,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 5.11,
-        "near_high": 0.926
-      },
-      {
-        "code": "603169",
-        "name": "兰石重装",
-        "price": 5.7,
-        "pct": 10.04,
-        "amount": 45447.0,
-        "turnover": 0.0,
-        "score": 43,
-        "tags": [
-          "连板2",
-          "二波启动"
-        ],
-        "volume_ratio": 5.27,
-        "near_high": 0.848
-      },
-      {
-        "code": "002104",
-        "name": "恒宝股份",
-        "price": 10.23,
-        "pct": 8.03,
-        "amount": 151193.0,
-        "turnover": 0.0,
-        "score": 41,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 4.83,
-        "near_high": 0.728
-      },
-      {
-        "code": "000628",
-        "name": "高新发展",
-        "price": 55.47,
-        "pct": 9.99,
-        "amount": 146399.0,
-        "turnover": 0.0,
-        "score": 40,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 1.48,
-        "near_high": 0.917
-      },
-      {
-        "code": "002042",
-        "name": "华孚时尚",
-        "price": 4.3,
-        "pct": 9.97,
-        "amount": 51477.0,
-        "turnover": 0.0,
-        "score": 40,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 1.1,
-        "near_high": 0.998
-      },
-      {
-        "code": "000545",
-        "name": "金浦钛业",
-        "price": 2.2,
+        "price": 18.92,
         "pct": 10.0,
-        "amount": 25020.0,
-        "turnover": 0.0,
-        "score": 40,
-        "tags": [
-          "连板2",
-          "二波启动"
-        ],
-        "volume_ratio": 1.96,
-        "near_high": 0.936
-      },
-      {
-        "code": "002959",
-        "name": "小熊电器",
-        "price": 38.45,
-        "pct": 10.01,
-        "amount": 47089.0,
-        "turnover": 0.0,
-        "score": 40,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 1.58,
-        "near_high": 0.926
-      },
-      {
-        "code": "002017",
-        "name": "东信和平",
-        "price": 13.89,
-        "pct": 6.76,
-        "amount": 120648.0,
-        "turnover": 0.0,
-        "score": 39,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 5.31,
-        "near_high": 0.811
-      },
-      {
-        "code": "002855",
-        "name": "捷荣技术",
-        "price": 11.92,
-        "pct": 9.96,
-        "amount": 18567.0,
-        "turnover": 0.0,
-        "score": 37,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 1.32,
-        "near_high": 0.622
-      },
-      {
-        "code": "002086",
-        "name": "东方海洋",
-        "price": 4.91,
-        "pct": 10.09,
-        "amount": 249937.0,
-        "turnover": 0.0,
-        "score": 36,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 0.86,
-        "near_high": 0.952
-      }
-    ],
-    "main_rise": [
-      {
-        "code": "002226",
-        "name": "江南化工",
-        "price": 7.46,
-        "pct": 10.03,
-        "amount": 142299.0,
-        "turnover": 0.0,
-        "score": 60,
-        "tags": [
-          "连板2",
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 2.69,
-        "near_high": 1.0
-      },
-      {
-        "code": "600895",
-        "name": "张江高科",
-        "price": 31.42,
-        "pct": 10.01,
-        "amount": 408968.0,
-        "turnover": 0.0,
-        "score": 60,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 3.34,
-        "near_high": 1.0
-      },
-      {
-        "code": "600198",
-        "name": "大唐电信",
-        "price": 8.01,
-        "pct": 10.03,
-        "amount": 71684.0,
-        "turnover": 0.0,
-        "score": 60,
-        "tags": [
-          "连板3",
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 5.14,
-        "near_high": 0.983
-      },
-      {
-        "code": "600839",
-        "name": "四川长虹",
-        "price": 8.6,
-        "pct": 9.97,
-        "amount": 621547.0,
-        "turnover": 0.0,
-        "score": 59,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 2.68,
-        "near_high": 1.0
-      },
-      {
-        "code": "002026",
-        "name": "山东威达",
-        "price": 16.08,
-        "pct": 9.99,
-        "amount": 121259.0,
-        "turnover": 0.0,
-        "score": 59,
-        "tags": [
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 3.31,
-        "near_high": 1.0
-      },
-      {
-        "code": "000536",
-        "name": "华映科技",
-        "price": 3.97,
-        "pct": 9.97,
-        "amount": 185867.0,
-        "turnover": 0.0,
-        "score": 59,
-        "tags": [
-          "连板3",
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 6.37,
-        "near_high": 1.0
-      },
-      {
-        "code": "000158",
-        "name": "常山北明",
-        "price": 24.19,
-        "pct": 8.18,
-        "amount": 1208980.0,
-        "turnover": 0.0,
-        "score": 58,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 5.01,
-        "near_high": 1.0
-      },
-      {
-        "code": "600410",
-        "name": "华胜天成",
-        "price": 27.5,
-        "pct": 10.0,
-        "amount": 1149299.0,
-        "turnover": 0.0,
-        "score": 56,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 1.68,
-        "near_high": 1.0
-      },
-      {
-        "code": "600381",
-        "name": "青海春天",
-        "price": 5.43,
-        "pct": 6.47,
-        "amount": 26954.0,
-        "turnover": 0.0,
-        "score": 56,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 4.1,
-        "near_high": 1.0
-      },
-      {
-        "code": "000409",
-        "name": "云鼎科技",
-        "price": 10.48,
-        "pct": 4.8,
-        "amount": 76254.0,
-        "turnover": 0.0,
-        "score": 54,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 4.47,
-        "near_high": 1.0
-      },
-      {
-        "code": "600809",
-        "name": "山西汾酒",
-        "price": 147.26,
-        "pct": 4.96,
-        "amount": 169423.0,
+        "amount": 62720.0,
         "turnover": 0.0,
         "score": 50,
         "tags": [
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 1.55,
-        "near_high": 1.0
-      },
-      {
-        "code": "002268",
-        "name": "电科网安",
-        "price": 16.91,
-        "pct": 10.02,
-        "amount": 26953.0,
-        "turnover": 0.0,
-        "score": 48,
-        "tags": [
           "连板2",
           "二波启动",
-          "主升趋势"
-        ],
-        "volume_ratio": 1.15,
-        "near_high": 1.0
-      }
-    ],
-    "trend": [
-      {
-        "code": "002226",
-        "name": "江南化工",
-        "price": 7.46,
-        "pct": 10.03,
-        "amount": 142299.0,
-        "turnover": 0.0,
-        "score": 60,
-        "tags": [
-          "连板2",
-          "二波启动",
-          "主升趋势",
           "放量突破"
         ],
-        "volume_ratio": 2.69,
+        "volume_ratio": 3.66,
         "near_high": 1.0
       },
       {
-        "code": "600895",
-        "name": "张江高科",
-        "price": 31.42,
-        "pct": 10.01,
-        "amount": 408968.0,
-        "turnover": 0.0,
-        "score": 60,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 3.34,
-        "near_high": 1.0
-      },
-      {
-        "code": "600198",
-        "name": "大唐电信",
-        "price": 8.01,
-        "pct": 10.03,
-        "amount": 71684.0,
-        "turnover": 0.0,
-        "score": 60,
-        "tags": [
-          "连板3",
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 5.14,
-        "near_high": 0.983
-      },
-      {
-        "code": "600839",
-        "name": "四川长虹",
-        "price": 8.6,
-        "pct": 9.97,
-        "amount": 621547.0,
-        "turnover": 0.0,
-        "score": 59,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 2.68,
-        "near_high": 1.0
-      },
-      {
-        "code": "002026",
-        "name": "山东威达",
-        "price": 16.08,
-        "pct": 9.99,
-        "amount": 121259.0,
-        "turnover": 0.0,
-        "score": 59,
-        "tags": [
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 3.31,
-        "near_high": 1.0
-      },
-      {
-        "code": "000536",
-        "name": "华映科技",
-        "price": 3.97,
-        "pct": 9.97,
-        "amount": 185867.0,
-        "turnover": 0.0,
-        "score": 59,
-        "tags": [
-          "连板3",
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 6.37,
-        "near_high": 1.0
-      },
-      {
-        "code": "000158",
-        "name": "常山北明",
-        "price": 24.19,
-        "pct": 8.18,
-        "amount": 1208980.0,
-        "turnover": 0.0,
-        "score": 58,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 5.01,
-        "near_high": 1.0
-      },
-      {
-        "code": "600410",
-        "name": "华胜天成",
-        "price": 27.5,
+        "code": "001255",
+        "name": "博菲电气",
+        "price": 28.06,
         "pct": 10.0,
-        "amount": 1149299.0,
-        "turnover": 0.0,
-        "score": 56,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 1.68,
-        "near_high": 1.0
-      },
-      {
-        "code": "600381",
-        "name": "青海春天",
-        "price": 5.43,
-        "pct": 6.47,
-        "amount": 26954.0,
-        "turnover": 0.0,
-        "score": 56,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 4.1,
-        "near_high": 1.0
-      },
-      {
-        "code": "000409",
-        "name": "云鼎科技",
-        "price": 10.48,
-        "pct": 4.8,
-        "amount": 76254.0,
-        "turnover": 0.0,
-        "score": 54,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 4.47,
-        "near_high": 1.0
-      },
-      {
-        "code": "000066",
-        "name": "中国长城",
-        "price": 14.17,
-        "pct": 10.02,
-        "amount": 335670.0,
-        "turnover": 0.0,
-        "score": 52,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 2.39,
-        "near_high": 0.893
-      },
-      {
-        "code": "600809",
-        "name": "山西汾酒",
-        "price": 147.26,
-        "pct": 4.96,
-        "amount": 169423.0,
+        "amount": 30021.0,
         "turnover": 0.0,
         "score": 50,
         "tags": [
-          "主升趋势",
+          "连板3",
+          "二波启动",
           "放量突破"
         ],
-        "volume_ratio": 1.55,
+        "volume_ratio": 5.85,
         "near_high": 1.0
-      },
-      {
-        "code": "003029",
-        "name": "吉大正元",
-        "price": 21.88,
-        "pct": 6.78,
-        "amount": 110402.0,
-        "turnover": 0.0,
-        "score": 49,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 3.52,
-        "near_high": 0.822
-      },
-      {
-        "code": "002268",
-        "name": "电科网安",
-        "price": 16.91,
-        "pct": 10.02,
-        "amount": 26953.0,
-        "turnover": 0.0,
-        "score": 48,
-        "tags": [
-          "连板2",
-          "二波启动",
-          "主升趋势"
-        ],
-        "volume_ratio": 1.15,
-        "near_high": 1.0
-      },
-      {
-        "code": "003040",
-        "name": "楚天龙",
-        "price": 14.35,
-        "pct": 5.05,
-        "amount": 185011.0,
-        "turnover": 0.0,
-        "score": 48,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 3.96,
-        "near_high": 0.625
-      },
-      {
-        "code": "000555",
-        "name": "神州信息",
-        "price": 11.8,
-        "pct": 9.97,
-        "amount": 20811.0,
-        "turnover": 0.0,
-        "score": 47,
-        "tags": [
-          "连板2",
-          "二波启动"
-        ],
-        "volume_ratio": 0.93,
-        "near_high": 1.0
-      },
-      {
-        "code": "600571",
-        "name": "信雅达",
-        "price": 10.69,
-        "pct": 9.98,
-        "amount": 68125.0,
-        "turnover": 0.0,
-        "score": 46,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 5.06,
-        "near_high": 0.964
       },
       {
         "code": "603232",
         "name": "格尔软件",
-        "price": 19.37,
-        "pct": 9.99,
-        "amount": 13581.0,
-        "turnover": 0.0,
-        "score": 46,
-        "tags": [
-          "连板3",
-          "二波启动"
-        ],
-        "volume_ratio": 0.71,
-        "near_high": 1.0
-      },
-      {
-        "code": "603919",
-        "name": "金徽酒",
-        "price": 17.2,
-        "pct": 9.97,
-        "amount": 36825.0,
-        "turnover": 0.0,
-        "score": 46,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 2.61,
-        "near_high": 0.964
-      },
-      {
-        "code": "000521",
-        "name": "长虹美菱",
-        "price": 5.02,
-        "pct": 10.09,
-        "amount": 15716.0,
-        "turnover": 0.0,
-        "score": 45,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 0.5,
-        "near_high": 1.0
-      },
-      {
-        "code": "002774",
-        "name": "快意电梯",
-        "price": 17.1,
-        "pct": 5.56,
-        "amount": 29190.0,
-        "turnover": 0.0,
-        "score": 45,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 1.73,
-        "near_high": 0.898
-      },
-      {
-        "code": "600171",
-        "name": "上海贝岭",
-        "price": 21.63,
+        "price": 21.31,
         "pct": 10.02,
-        "amount": 71310.0,
+        "amount": 11333.0,
         "turnover": 0.0,
-        "score": 43,
+        "score": 45,
         "tags": [
+          "连板4",
           "二波启动"
         ],
-        "volume_ratio": 2.89,
-        "near_high": 0.932
-      },
-      {
-        "code": "600120",
-        "name": "浙江东方",
-        "price": 4.6,
-        "pct": 10.05,
-        "amount": 113846.0,
-        "turnover": 0.0,
-        "score": 43,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 5.11,
-        "near_high": 0.926
-      },
-      {
-        "code": "603169",
-        "name": "兰石重装",
-        "price": 5.7,
-        "pct": 10.04,
-        "amount": 45447.0,
-        "turnover": 0.0,
-        "score": 43,
-        "tags": [
-          "连板2",
-          "二波启动"
-        ],
-        "volume_ratio": 5.27,
-        "near_high": 0.848
-      },
-      {
-        "code": "002104",
-        "name": "恒宝股份",
-        "price": 10.23,
-        "pct": 8.03,
-        "amount": 151193.0,
-        "turnover": 0.0,
-        "score": 41,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 4.83,
-        "near_high": 0.728
-      },
-      {
-        "code": "000628",
-        "name": "高新发展",
-        "price": 55.47,
-        "pct": 9.99,
-        "amount": 146399.0,
-        "turnover": 0.0,
-        "score": 40,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 1.48,
-        "near_high": 0.917
-      },
-      {
-        "code": "002042",
-        "name": "华孚时尚",
-        "price": 4.3,
-        "pct": 9.97,
-        "amount": 51477.0,
-        "turnover": 0.0,
-        "score": 40,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 1.1,
-        "near_high": 0.998
-      },
-      {
-        "code": "000545",
-        "name": "金浦钛业",
-        "price": 2.2,
-        "pct": 10.0,
-        "amount": 25020.0,
-        "turnover": 0.0,
-        "score": 40,
-        "tags": [
-          "连板2",
-          "二波启动"
-        ],
-        "volume_ratio": 1.96,
-        "near_high": 0.936
-      },
-      {
-        "code": "002959",
-        "name": "小熊电器",
-        "price": 38.45,
-        "pct": 10.01,
-        "amount": 47089.0,
-        "turnover": 0.0,
-        "score": 40,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 1.58,
-        "near_high": 0.926
-      },
-      {
-        "code": "002017",
-        "name": "东信和平",
-        "price": 13.89,
-        "pct": 6.76,
-        "amount": 120648.0,
-        "turnover": 0.0,
-        "score": 39,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 5.31,
-        "near_high": 0.811
+        "volume_ratio": 0.55,
+        "near_high": 1.0
       },
       {
         "code": "002855",
         "name": "捷荣技术",
-        "price": 11.92,
-        "pct": 9.96,
-        "amount": 18567.0,
+        "price": 13.11,
+        "pct": 9.98,
+        "amount": 8177.0,
         "turnover": 0.0,
-        "score": 37,
+        "score": 38,
         "tags": [
+          "连板2",
           "二波启动"
         ],
-        "volume_ratio": 1.32,
-        "near_high": 0.622
+        "volume_ratio": 0.51,
+        "near_high": 0.685
       },
       {
-        "code": "002086",
-        "name": "东方海洋",
-        "price": 4.91,
-        "pct": 10.09,
-        "amount": 249937.0,
+        "code": "603838",
+        "name": "四通股份",
+        "price": 14.15,
+        "pct": 10.03,
+        "amount": 478.0,
         "turnover": 0.0,
-        "score": 36,
+        "score": 30,
         "tags": [
+          "连板2",
           "二波启动"
         ],
-        "volume_ratio": 0.86,
-        "near_high": 0.952
-      },
-      {
-        "code": "002298",
-        "name": "中电鑫龙",
-        "price": 8.69,
-        "pct": 10.0,
-        "amount": 49222.0,
-        "turnover": 0.0,
-        "score": 35,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 1.15,
-        "near_high": 0.945
+        "volume_ratio": 0.09,
+        "near_high": 0.961
       },
       {
         "code": "603038",
         "name": "华立股份",
-        "price": 13.06,
+        "price": 14.37,
         "pct": 10.03,
-        "amount": 29785.0,
+        "amount": 5396.0,
+        "turnover": 0.0,
+        "score": 28,
+        "tags": [
+          "连板2",
+          "二波启动"
+        ],
+        "volume_ratio": 0.4,
+        "near_high": 0.818
+      }
+    ],
+    "second_wave": [
+      {
+        "code": "000536",
+        "name": "华映科技",
+        "price": 4.37,
+        "pct": 10.08,
+        "amount": 141674.0,
+        "turnover": 0.0,
+        "score": 60,
+        "tags": [
+          "连板4",
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 3.5,
+        "near_high": 1.0
+      },
+      {
+        "code": "000062",
+        "name": "深圳华强",
+        "price": 29.34,
+        "pct": 10.01,
+        "amount": 435533.0,
+        "turnover": 0.0,
+        "score": 60,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.81,
+        "near_high": 1.0
+      },
+      {
+        "code": "000555",
+        "name": "神州信息",
+        "price": 12.98,
+        "pct": 10.0,
+        "amount": 68158.0,
+        "turnover": 0.0,
+        "score": 60,
+        "tags": [
+          "连板3",
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.49,
+        "near_high": 1.0
+      },
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "price": 18.6,
+        "pct": 9.99,
+        "amount": 298860.0,
+        "turnover": 0.0,
+        "score": 59,
+        "tags": [
+          "连板3",
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 7.54,
+        "near_high": 1.0
+      },
+      {
+        "code": "600983",
+        "name": "惠而浦",
+        "price": 9.14,
+        "pct": 9.99,
+        "amount": 12516.0,
+        "turnover": 0.0,
+        "score": 59,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.5,
+        "near_high": 1.0
+      },
+      {
+        "code": "002065",
+        "name": "东华软件",
+        "price": 7.99,
+        "pct": 8.71,
+        "amount": 304910.0,
+        "turnover": 0.0,
+        "score": 58,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 5.1,
+        "near_high": 1.0
+      },
+      {
+        "code": "600381",
+        "name": "青海春天",
+        "price": 5.89,
+        "pct": 8.47,
+        "amount": 28108.0,
+        "turnover": 0.0,
+        "score": 58,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 3.33,
+        "near_high": 1.0
+      },
+      {
+        "code": "002568",
+        "name": "百润股份",
+        "price": 18.92,
+        "pct": 10.0,
+        "amount": 53447.0,
+        "turnover": 0.0,
+        "score": 57,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 2.84,
+        "near_high": 0.966
+      },
+      {
+        "code": "600839",
+        "name": "四川长虹",
+        "price": 9.26,
+        "pct": 7.67,
+        "amount": 840567.0,
+        "turnover": 0.0,
+        "score": 57,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.82,
+        "near_high": 1.0
+      },
+      {
+        "code": "002718",
+        "name": "友邦吊顶",
+        "price": 91.21,
+        "pct": 7.56,
+        "amount": 27498.0,
+        "turnover": 0.0,
+        "score": 57,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.31,
+        "near_high": 1.0
+      },
+      {
+        "code": "000521",
+        "name": "长虹美菱",
+        "price": 5.52,
+        "pct": 9.96,
+        "amount": 62456.0,
+        "turnover": 0.0,
+        "score": 56,
+        "tags": [
+          "连板2",
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 1.63,
+        "near_high": 1.0
+      },
+      {
+        "code": "603883",
+        "name": "老百姓",
+        "price": 15.87,
+        "pct": 6.51,
+        "amount": 57766.0,
+        "turnover": 0.0,
+        "score": 56,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.76,
+        "near_high": 1.0
+      },
+      {
+        "code": "002043",
+        "name": "兔 宝 宝",
+        "price": 13.78,
+        "pct": 6.41,
+        "amount": 33008.0,
+        "turnover": 0.0,
+        "score": 55,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.15,
+        "near_high": 1.0
+      },
+      {
+        "code": "603816",
+        "name": "顾家家居",
+        "price": 27.31,
+        "pct": 7.01,
+        "amount": 28305.0,
+        "turnover": 0.0,
+        "score": 54,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 1.81,
+        "near_high": 1.0
+      },
+      {
+        "code": "002570",
+        "name": "贝因美",
+        "price": 4.59,
+        "pct": 7.75,
+        "amount": 37243.0,
+        "turnover": 0.0,
+        "score": 54,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 4.5,
+        "near_high": 0.964
+      },
+      {
+        "code": "002900",
+        "name": "哈三联",
+        "price": 11.76,
+        "pct": 10.01,
+        "amount": 48527.0,
+        "turnover": 0.0,
+        "score": 53,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 2.83,
+        "near_high": 0.9
+      },
+      {
+        "code": "002086",
+        "name": "东方海洋",
+        "price": 5.31,
+        "pct": 8.15,
+        "amount": 450531.0,
+        "turnover": 0.0,
+        "score": 53,
+        "tags": [
+          "二波启动",
+          "主升趋势"
+        ],
+        "volume_ratio": 1.44,
+        "near_high": 1.0
+      },
+      {
+        "code": "002727",
+        "name": "一心堂",
+        "price": 13.95,
+        "pct": 6.33,
+        "amount": 28619.0,
+        "turnover": 0.0,
+        "score": 51,
+        "tags": [
+          "二波启动",
+          "主升趋势"
+        ],
+        "volume_ratio": 1.41,
+        "near_high": 1.0
+      },
+      {
+        "code": "603112",
+        "name": "华翔股份",
+        "price": 17.44,
+        "pct": 10.03,
+        "amount": 59189.0,
+        "turnover": 0.0,
+        "score": 50,
+        "tags": [
+          "二波启动",
+          "放量突破"
+        ],
+        "volume_ratio": 3.13,
+        "near_high": 0.999
+      },
+      {
+        "code": "603919",
+        "name": "金徽酒",
+        "price": 18.92,
+        "pct": 10.0,
+        "amount": 62720.0,
+        "turnover": 0.0,
+        "score": 50,
+        "tags": [
+          "连板2",
+          "二波启动",
+          "放量突破"
+        ],
+        "volume_ratio": 3.66,
+        "near_high": 1.0
+      },
+      {
+        "code": "001255",
+        "name": "博菲电气",
+        "price": 28.06,
+        "pct": 10.0,
+        "amount": 30021.0,
+        "turnover": 0.0,
+        "score": 50,
+        "tags": [
+          "连板3",
+          "二波启动",
+          "放量突破"
+        ],
+        "volume_ratio": 5.85,
+        "near_high": 1.0
+      },
+      {
+        "code": "002925",
+        "name": "盈趣科技",
+        "price": 21.36,
+        "pct": 7.88,
+        "amount": 70419.0,
+        "turnover": 0.0,
+        "score": 50,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 3.54,
+        "near_high": 0.855
+      },
+      {
+        "code": "003040",
+        "name": "楚天龙",
+        "price": 15.22,
+        "pct": 6.06,
+        "amount": 162490.0,
+        "turnover": 0.0,
+        "score": 49,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 3.04,
+        "near_high": 0.663
+      },
+      {
+        "code": "603080",
+        "name": "新疆火炬",
+        "price": 21.71,
+        "pct": 9.98,
+        "amount": 12967.0,
+        "turnover": 0.0,
+        "score": 48,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 1.02,
+        "near_high": 1.0
+      },
+      {
+        "code": "002104",
+        "name": "恒宝股份",
+        "price": 10.77,
+        "pct": 5.28,
+        "amount": 152458.0,
+        "turnover": 0.0,
+        "score": 48,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 4.05,
+        "near_high": 0.796
+      },
+      {
+        "code": "002990",
+        "name": "盛视科技",
+        "price": 36.66,
+        "pct": 9.99,
+        "amount": 49612.0,
+        "turnover": 0.0,
+        "score": 47,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 1.34,
+        "near_high": 0.6
+      },
+      {
+        "code": "600235",
+        "name": "民丰特纸",
+        "price": 5.67,
+        "pct": 10.1,
+        "amount": 19054.0,
+        "turnover": 0.0,
+        "score": 47,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 5.26,
+        "near_high": 0.943
+      },
+      {
+        "code": "600356",
+        "name": "恒丰纸业",
+        "price": 10.58,
+        "pct": 9.98,
+        "amount": 13946.0,
+        "turnover": 0.0,
+        "score": 47,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 1.29,
+        "near_high": 0.923
+      },
+      {
+        "code": "600861",
+        "name": "北京人力",
+        "price": 13.36,
+        "pct": 7.74,
+        "amount": 13104.0,
+        "turnover": 0.0,
+        "score": 47,
+        "tags": [
+          "二波启动",
+          "放量突破"
+        ],
+        "volume_ratio": 3.46,
+        "near_high": 1.0
+      },
+      {
+        "code": "002272",
+        "name": "川润股份",
+        "price": 13.03,
+        "pct": 5.42,
+        "amount": 118169.0,
+        "turnover": 0.0,
+        "score": 47,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 2.17,
+        "near_high": 0.734
+      }
+    ],
+    "main_rise": [
+      {
+        "code": "000536",
+        "name": "华映科技",
+        "price": 4.37,
+        "pct": 10.08,
+        "amount": 141674.0,
+        "turnover": 0.0,
+        "score": 60,
+        "tags": [
+          "连板4",
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 3.5,
+        "near_high": 1.0
+      },
+      {
+        "code": "000062",
+        "name": "深圳华强",
+        "price": 29.34,
+        "pct": 10.01,
+        "amount": 435533.0,
+        "turnover": 0.0,
+        "score": 60,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.81,
+        "near_high": 1.0
+      },
+      {
+        "code": "000555",
+        "name": "神州信息",
+        "price": 12.98,
+        "pct": 10.0,
+        "amount": 68158.0,
+        "turnover": 0.0,
+        "score": 60,
+        "tags": [
+          "连板3",
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.49,
+        "near_high": 1.0
+      },
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "price": 18.6,
+        "pct": 9.99,
+        "amount": 298860.0,
+        "turnover": 0.0,
+        "score": 59,
+        "tags": [
+          "连板3",
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 7.54,
+        "near_high": 1.0
+      },
+      {
+        "code": "600983",
+        "name": "惠而浦",
+        "price": 9.14,
+        "pct": 9.99,
+        "amount": 12516.0,
+        "turnover": 0.0,
+        "score": 59,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.5,
+        "near_high": 1.0
+      },
+      {
+        "code": "600809",
+        "name": "山西汾酒",
+        "price": 159.83,
+        "pct": 8.54,
+        "amount": 290683.0,
+        "turnover": 0.0,
+        "score": 58,
+        "tags": [
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.34,
+        "near_high": 1.0
+      },
+      {
+        "code": "002065",
+        "name": "东华软件",
+        "price": 7.99,
+        "pct": 8.71,
+        "amount": 304910.0,
+        "turnover": 0.0,
+        "score": 58,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 5.1,
+        "near_high": 1.0
+      },
+      {
+        "code": "600381",
+        "name": "青海春天",
+        "price": 5.89,
+        "pct": 8.47,
+        "amount": 28108.0,
+        "turnover": 0.0,
+        "score": 58,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 3.33,
+        "near_high": 1.0
+      },
+      {
+        "code": "600839",
+        "name": "四川长虹",
+        "price": 9.26,
+        "pct": 7.67,
+        "amount": 840567.0,
+        "turnover": 0.0,
+        "score": 57,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.82,
+        "near_high": 1.0
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "price": 10.89,
+        "pct": 7.61,
+        "amount": 241450.0,
+        "turnover": 0.0,
+        "score": 57,
+        "tags": [
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.89,
+        "near_high": 1.0
+      },
+      {
+        "code": "002718",
+        "name": "友邦吊顶",
+        "price": 91.21,
+        "pct": 7.56,
+        "amount": 27498.0,
+        "turnover": 0.0,
+        "score": 57,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.31,
+        "near_high": 1.0
+      },
+      {
+        "code": "600132",
+        "name": "重庆啤酒",
+        "price": 44.4,
+        "pct": 7.35,
+        "amount": 58032.0,
+        "turnover": 0.0,
+        "score": 57,
+        "tags": [
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.78,
+        "near_high": 1.0
+      },
+      {
+        "code": "000521",
+        "name": "长虹美菱",
+        "price": 5.52,
+        "pct": 9.96,
+        "amount": 62456.0,
+        "turnover": 0.0,
+        "score": 56,
+        "tags": [
+          "连板2",
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 1.63,
+        "near_high": 1.0
+      },
+      {
+        "code": "603883",
+        "name": "老百姓",
+        "price": 15.87,
+        "pct": 6.51,
+        "amount": 57766.0,
+        "turnover": 0.0,
+        "score": 56,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.76,
+        "near_high": 1.0
+      },
+      {
+        "code": "002043",
+        "name": "兔 宝 宝",
+        "price": 13.78,
+        "pct": 6.41,
+        "amount": 33008.0,
+        "turnover": 0.0,
+        "score": 55,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.15,
+        "near_high": 1.0
+      },
+      {
+        "code": "000729",
+        "name": "燕京啤酒",
+        "price": 12.4,
+        "pct": 5.8,
+        "amount": 76631.0,
+        "turnover": 0.0,
+        "score": 55,
+        "tags": [
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.54,
+        "near_high": 1.0
+      },
+      {
+        "code": "603816",
+        "name": "顾家家居",
+        "price": 27.31,
+        "pct": 7.01,
+        "amount": 28305.0,
+        "turnover": 0.0,
+        "score": 54,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 1.81,
+        "near_high": 1.0
+      },
+      {
+        "code": "002086",
+        "name": "东方海洋",
+        "price": 5.31,
+        "pct": 8.15,
+        "amount": 450531.0,
+        "turnover": 0.0,
+        "score": 53,
+        "tags": [
+          "二波启动",
+          "主升趋势"
+        ],
+        "volume_ratio": 1.44,
+        "near_high": 1.0
+      },
+      {
+        "code": "002946",
+        "name": "新乳业",
+        "price": 19.11,
+        "pct": 6.28,
+        "amount": 24999.0,
+        "turnover": 0.0,
+        "score": 52,
+        "tags": [
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 1.68,
+        "near_high": 1.0
+      },
+      {
+        "code": "600968",
+        "name": "海油发展",
+        "price": 4.49,
+        "pct": 5.65,
+        "amount": 27489.0,
+        "turnover": 0.0,
+        "score": 52,
+        "tags": [
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 1.79,
+        "near_high": 1.0
+      },
+      {
+        "code": "002727",
+        "name": "一心堂",
+        "price": 13.95,
+        "pct": 6.33,
+        "amount": 28619.0,
+        "turnover": 0.0,
+        "score": 51,
+        "tags": [
+          "二波启动",
+          "主升趋势"
+        ],
+        "volume_ratio": 1.41,
+        "near_high": 1.0
+      },
+      {
+        "code": "603708",
+        "name": "家家悦",
+        "price": 11.06,
+        "pct": 10.05,
+        "amount": 46955.0,
+        "turnover": 0.0,
+        "score": 49,
+        "tags": [
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 1.98,
+        "near_high": 0.984
+      }
+    ],
+    "trend": [
+      {
+        "code": "000536",
+        "name": "华映科技",
+        "price": 4.37,
+        "pct": 10.08,
+        "amount": 141674.0,
+        "turnover": 0.0,
+        "score": 60,
+        "tags": [
+          "连板4",
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 3.5,
+        "near_high": 1.0
+      },
+      {
+        "code": "000062",
+        "name": "深圳华强",
+        "price": 29.34,
+        "pct": 10.01,
+        "amount": 435533.0,
+        "turnover": 0.0,
+        "score": 60,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.81,
+        "near_high": 1.0
+      },
+      {
+        "code": "000555",
+        "name": "神州信息",
+        "price": 12.98,
+        "pct": 10.0,
+        "amount": 68158.0,
+        "turnover": 0.0,
+        "score": 60,
+        "tags": [
+          "连板3",
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.49,
+        "near_high": 1.0
+      },
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "price": 18.6,
+        "pct": 9.99,
+        "amount": 298860.0,
+        "turnover": 0.0,
+        "score": 59,
+        "tags": [
+          "连板3",
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 7.54,
+        "near_high": 1.0
+      },
+      {
+        "code": "600983",
+        "name": "惠而浦",
+        "price": 9.14,
+        "pct": 9.99,
+        "amount": 12516.0,
+        "turnover": 0.0,
+        "score": 59,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.5,
+        "near_high": 1.0
+      },
+      {
+        "code": "600809",
+        "name": "山西汾酒",
+        "price": 159.83,
+        "pct": 8.54,
+        "amount": 290683.0,
+        "turnover": 0.0,
+        "score": 58,
+        "tags": [
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.34,
+        "near_high": 1.0
+      },
+      {
+        "code": "002065",
+        "name": "东华软件",
+        "price": 7.99,
+        "pct": 8.71,
+        "amount": 304910.0,
+        "turnover": 0.0,
+        "score": 58,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 5.1,
+        "near_high": 1.0
+      },
+      {
+        "code": "600381",
+        "name": "青海春天",
+        "price": 5.89,
+        "pct": 8.47,
+        "amount": 28108.0,
+        "turnover": 0.0,
+        "score": 58,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 3.33,
+        "near_high": 1.0
+      },
+      {
+        "code": "002568",
+        "name": "百润股份",
+        "price": 18.92,
+        "pct": 10.0,
+        "amount": 53447.0,
+        "turnover": 0.0,
+        "score": 57,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 2.84,
+        "near_high": 0.966
+      },
+      {
+        "code": "600839",
+        "name": "四川长虹",
+        "price": 9.26,
+        "pct": 7.67,
+        "amount": 840567.0,
+        "turnover": 0.0,
+        "score": 57,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.82,
+        "near_high": 1.0
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "price": 10.89,
+        "pct": 7.61,
+        "amount": 241450.0,
+        "turnover": 0.0,
+        "score": 57,
+        "tags": [
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.89,
+        "near_high": 1.0
+      },
+      {
+        "code": "002718",
+        "name": "友邦吊顶",
+        "price": 91.21,
+        "pct": 7.56,
+        "amount": 27498.0,
+        "turnover": 0.0,
+        "score": 57,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.31,
+        "near_high": 1.0
+      },
+      {
+        "code": "600132",
+        "name": "重庆啤酒",
+        "price": 44.4,
+        "pct": 7.35,
+        "amount": 58032.0,
+        "turnover": 0.0,
+        "score": 57,
+        "tags": [
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.78,
+        "near_high": 1.0
+      },
+      {
+        "code": "000521",
+        "name": "长虹美菱",
+        "price": 5.52,
+        "pct": 9.96,
+        "amount": 62456.0,
+        "turnover": 0.0,
+        "score": 56,
+        "tags": [
+          "连板2",
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 1.63,
+        "near_high": 1.0
+      },
+      {
+        "code": "603883",
+        "name": "老百姓",
+        "price": 15.87,
+        "pct": 6.51,
+        "amount": 57766.0,
+        "turnover": 0.0,
+        "score": 56,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.76,
+        "near_high": 1.0
+      },
+      {
+        "code": "002043",
+        "name": "兔 宝 宝",
+        "price": 13.78,
+        "pct": 6.41,
+        "amount": 33008.0,
+        "turnover": 0.0,
+        "score": 55,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.15,
+        "near_high": 1.0
+      },
+      {
+        "code": "000729",
+        "name": "燕京啤酒",
+        "price": 12.4,
+        "pct": 5.8,
+        "amount": 76631.0,
+        "turnover": 0.0,
+        "score": 55,
+        "tags": [
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 2.54,
+        "near_high": 1.0
+      },
+      {
+        "code": "603816",
+        "name": "顾家家居",
+        "price": 27.31,
+        "pct": 7.01,
+        "amount": 28305.0,
+        "turnover": 0.0,
+        "score": 54,
+        "tags": [
+          "二波启动",
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 1.81,
+        "near_high": 1.0
+      },
+      {
+        "code": "002570",
+        "name": "贝因美",
+        "price": 4.59,
+        "pct": 7.75,
+        "amount": 37243.0,
+        "turnover": 0.0,
+        "score": 54,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 4.5,
+        "near_high": 0.964
+      },
+      {
+        "code": "002900",
+        "name": "哈三联",
+        "price": 11.76,
+        "pct": 10.01,
+        "amount": 48527.0,
+        "turnover": 0.0,
+        "score": 53,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 2.83,
+        "near_high": 0.9
+      },
+      {
+        "code": "002086",
+        "name": "东方海洋",
+        "price": 5.31,
+        "pct": 8.15,
+        "amount": 450531.0,
+        "turnover": 0.0,
+        "score": 53,
+        "tags": [
+          "二波启动",
+          "主升趋势"
+        ],
+        "volume_ratio": 1.44,
+        "near_high": 1.0
+      },
+      {
+        "code": "002946",
+        "name": "新乳业",
+        "price": 19.11,
+        "pct": 6.28,
+        "amount": 24999.0,
+        "turnover": 0.0,
+        "score": 52,
+        "tags": [
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 1.68,
+        "near_high": 1.0
+      },
+      {
+        "code": "600968",
+        "name": "海油发展",
+        "price": 4.49,
+        "pct": 5.65,
+        "amount": 27489.0,
+        "turnover": 0.0,
+        "score": 52,
+        "tags": [
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 1.79,
+        "near_high": 1.0
+      },
+      {
+        "code": "002727",
+        "name": "一心堂",
+        "price": 13.95,
+        "pct": 6.33,
+        "amount": 28619.0,
+        "turnover": 0.0,
+        "score": 51,
+        "tags": [
+          "二波启动",
+          "主升趋势"
+        ],
+        "volume_ratio": 1.41,
+        "near_high": 1.0
+      },
+      {
+        "code": "603112",
+        "name": "华翔股份",
+        "price": 17.44,
+        "pct": 10.03,
+        "amount": 59189.0,
+        "turnover": 0.0,
+        "score": 50,
+        "tags": [
+          "二波启动",
+          "放量突破"
+        ],
+        "volume_ratio": 3.13,
+        "near_high": 0.999
+      },
+      {
+        "code": "603919",
+        "name": "金徽酒",
+        "price": 18.92,
+        "pct": 10.0,
+        "amount": 62720.0,
+        "turnover": 0.0,
+        "score": 50,
+        "tags": [
+          "连板2",
+          "二波启动",
+          "放量突破"
+        ],
+        "volume_ratio": 3.66,
+        "near_high": 1.0
+      },
+      {
+        "code": "001255",
+        "name": "博菲电气",
+        "price": 28.06,
+        "pct": 10.0,
+        "amount": 30021.0,
+        "turnover": 0.0,
+        "score": 50,
+        "tags": [
+          "连板3",
+          "二波启动",
+          "放量突破"
+        ],
+        "volume_ratio": 5.85,
+        "near_high": 1.0
+      },
+      {
+        "code": "002925",
+        "name": "盈趣科技",
+        "price": 21.36,
+        "pct": 7.88,
+        "amount": 70419.0,
+        "turnover": 0.0,
+        "score": 50,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 3.54,
+        "near_high": 0.855
+      },
+      {
+        "code": "603708",
+        "name": "家家悦",
+        "price": 11.06,
+        "pct": 10.05,
+        "amount": 46955.0,
+        "turnover": 0.0,
+        "score": 49,
+        "tags": [
+          "主升趋势",
+          "放量突破"
+        ],
+        "volume_ratio": 1.98,
+        "near_high": 0.984
+      },
+      {
+        "code": "003040",
+        "name": "楚天龙",
+        "price": 15.22,
+        "pct": 6.06,
+        "amount": 162490.0,
+        "turnover": 0.0,
+        "score": 49,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 3.04,
+        "near_high": 0.663
+      },
+      {
+        "code": "603080",
+        "name": "新疆火炬",
+        "price": 21.71,
+        "pct": 9.98,
+        "amount": 12967.0,
+        "turnover": 0.0,
+        "score": 48,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 1.02,
+        "near_high": 1.0
+      },
+      {
+        "code": "002104",
+        "name": "恒宝股份",
+        "price": 10.77,
+        "pct": 5.28,
+        "amount": 152458.0,
+        "turnover": 0.0,
+        "score": 48,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 4.05,
+        "near_high": 0.796
+      },
+      {
+        "code": "002990",
+        "name": "盛视科技",
+        "price": 36.66,
+        "pct": 9.99,
+        "amount": 49612.0,
+        "turnover": 0.0,
+        "score": 47,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 1.34,
+        "near_high": 0.6
+      },
+      {
+        "code": "600235",
+        "name": "民丰特纸",
+        "price": 5.67,
+        "pct": 10.1,
+        "amount": 19054.0,
+        "turnover": 0.0,
+        "score": 47,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 5.26,
+        "near_high": 0.943
+      },
+      {
+        "code": "600356",
+        "name": "恒丰纸业",
+        "price": 10.58,
+        "pct": 9.98,
+        "amount": 13946.0,
+        "turnover": 0.0,
+        "score": 47,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 1.29,
+        "near_high": 0.923
+      },
+      {
+        "code": "600861",
+        "name": "北京人力",
+        "price": 13.36,
+        "pct": 7.74,
+        "amount": 13104.0,
+        "turnover": 0.0,
+        "score": 47,
+        "tags": [
+          "二波启动",
+          "放量突破"
+        ],
+        "volume_ratio": 3.46,
+        "near_high": 1.0
+      },
+      {
+        "code": "002272",
+        "name": "川润股份",
+        "price": 13.03,
+        "pct": 5.42,
+        "amount": 118169.0,
+        "turnover": 0.0,
+        "score": 47,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 2.17,
+        "near_high": 0.734
+      },
+      {
+        "code": "603232",
+        "name": "格尔软件",
+        "price": 21.31,
+        "pct": 10.02,
+        "amount": 11333.0,
+        "turnover": 0.0,
+        "score": 45,
+        "tags": [
+          "连板4",
+          "二波启动"
+        ],
+        "volume_ratio": 0.55,
+        "near_high": 1.0
+      },
+      {
+        "code": "600059",
+        "name": "古越龙山",
+        "price": 8.64,
+        "pct": 10.06,
+        "amount": 68510.0,
+        "turnover": 0.0,
+        "score": 43,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 3.99,
+        "near_high": 0.704
+      },
+      {
+        "code": "603737",
+        "name": "三棵树",
+        "price": 23.19,
+        "pct": 10.01,
+        "amount": 25323.0,
+        "turnover": 0.0,
+        "score": 43,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 1.79,
+        "near_high": 0.969
+      },
+      {
+        "code": "600371",
+        "name": "万向德农",
+        "price": 14.02,
+        "pct": 5.33,
+        "amount": 118945.0,
+        "turnover": 0.0,
+        "score": 43,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 1.53,
+        "near_high": 0.811
+      },
+      {
+        "code": "000721",
+        "name": "西安饮食",
+        "price": 6.24,
+        "pct": 10.05,
+        "amount": 19587.0,
+        "turnover": 0.0,
+        "score": 42,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 2.29,
+        "near_high": 0.811
+      },
+      {
+        "code": "600882",
+        "name": "妙可蓝多",
+        "price": 20.07,
+        "pct": 6.64,
+        "amount": 33463.0,
+        "turnover": 0.0,
+        "score": 42,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 2.11,
+        "near_high": 0.959
+      },
+      {
+        "code": "603868",
+        "name": "飞科电器",
+        "price": 37.44,
+        "pct": 5.97,
+        "amount": 12599.0,
+        "turnover": 0.0,
+        "score": 42,
+        "tags": [
+          "二波启动",
+          "放量突破"
+        ],
+        "volume_ratio": 1.66,
+        "near_high": 1.0
+      },
+      {
+        "code": "002372",
+        "name": "伟星新材",
+        "price": 8.65,
+        "pct": 10.05,
+        "amount": 27166.0,
+        "turnover": 0.0,
+        "score": 39,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 2.77,
+        "near_high": 0.963
+      },
+      {
+        "code": "002076",
+        "name": "星光股份",
+        "price": 2.34,
+        "pct": 9.86,
+        "amount": 43141.0,
+        "turnover": 0.0,
+        "score": 39,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 1.34,
+        "near_high": 0.867
+      },
+      {
+        "code": "603983",
+        "name": "丸美生物",
+        "price": 30.72,
+        "pct": 9.99,
+        "amount": 11791.0,
+        "turnover": 0.0,
+        "score": 39,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 0.72,
+        "near_high": 0.896
+      },
+      {
+        "code": "002855",
+        "name": "捷荣技术",
+        "price": 13.11,
+        "pct": 9.98,
+        "amount": 8177.0,
+        "turnover": 0.0,
+        "score": 38,
+        "tags": [
+          "连板2",
+          "二波启动"
+        ],
+        "volume_ratio": 0.51,
+        "near_high": 0.685
+      },
+      {
+        "code": "002345",
+        "name": "潮宏基",
+        "price": 8.44,
+        "pct": 6.97,
+        "amount": 25177.0,
+        "turnover": 0.0,
+        "score": 38,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 2.12,
+        "near_high": 0.9
+      },
+      {
+        "code": "601789",
+        "name": "宁波建工",
+        "price": 4.02,
+        "pct": 5.24,
+        "amount": 34413.0,
+        "turnover": 0.0,
+        "score": 38,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 2.46,
+        "near_high": 0.922
+      },
+      {
+        "code": "002173",
+        "name": "创新医疗",
+        "price": 17.25,
+        "pct": 10.01,
+        "amount": 148966.0,
         "turnover": 0.0,
         "score": 35,
         "tags": [
           "二波启动"
         ],
-        "volume_ratio": 2.47,
-        "near_high": 0.743
+        "volume_ratio": 2.45,
+        "near_high": 0.923
       },
       {
-        "code": "600371",
-        "name": "万向德农",
-        "price": 13.31,
-        "pct": 10.0,
-        "amount": 82844.0,
+        "code": "000786",
+        "name": "北新建材",
+        "price": 16.24,
+        "pct": 10.03,
+        "amount": 86388.0,
         "turnover": 0.0,
-        "score": 33,
+        "score": 35,
         "tags": [
           "二波启动"
         ],
-        "volume_ratio": 1.1,
-        "near_high": 0.77
+        "volume_ratio": 2.7,
+        "near_high": 0.926
       },
       {
-        "code": "002956",
-        "name": "西麦食品",
-        "price": 19.5,
-        "pct": 6.21,
-        "amount": 14390.0,
+        "code": "603600",
+        "name": "永艺股份",
+        "price": 11.8,
+        "pct": 6.31,
+        "amount": 21739.0,
+        "turnover": 0.0,
+        "score": 35,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 2.42,
+        "near_high": 0.977
+      },
+      {
+        "code": "601778",
+        "name": "晶科科技",
+        "price": 2.96,
+        "pct": 10.04,
+        "amount": 56544.0,
+        "turnover": 0.0,
+        "score": 34,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 2.3,
+        "near_high": 0.798
+      },
+      {
+        "code": "002868",
+        "name": "绿康生化",
+        "price": 18.14,
+        "pct": 10.01,
+        "amount": 8964.0,
+        "turnover": 0.0,
+        "score": 34,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 2.36,
+        "near_high": 0.685
+      },
+      {
+        "code": "002612",
+        "name": "朗姿股份",
+        "price": 16.63,
+        "pct": 9.19,
+        "amount": 30565.0,
+        "turnover": 0.0,
+        "score": 34,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 2.5,
+        "near_high": 0.906
+      },
+      {
+        "code": "600256",
+        "name": "广汇能源",
+        "price": 6.81,
+        "pct": 5.91,
+        "amount": 107639.0,
+        "turnover": 0.0,
+        "score": 34,
+        "tags": [
+          "二波启动"
+        ],
+        "volume_ratio": 1.45,
+        "near_high": 0.918
+      },
+      {
+        "code": "603610",
+        "name": "麒盛科技",
+        "price": 9.91,
+        "pct": 9.99,
+        "amount": 7291.0,
         "turnover": 0.0,
         "score": 31,
         "tags": [
           "二波启动"
         ],
-        "volume_ratio": 1.68,
-        "near_high": 0.942
+        "volume_ratio": 1.62,
+        "near_high": 0.694
       },
       {
-        "code": "002889",
-        "name": "东方嘉盛",
-        "price": 15.33,
-        "pct": 9.97,
-        "amount": 76037.0,
+        "code": "603833",
+        "name": "欧派家居",
+        "price": 29.74,
+        "pct": 7.44,
+        "amount": 19194.0,
         "turnover": 0.0,
-        "score": 30,
+        "score": 31,
         "tags": [
           "二波启动"
         ],
-        "volume_ratio": 1.5,
-        "near_high": 0.909
+        "volume_ratio": 2.12,
+        "near_high": 0.92
       },
       {
-        "code": "000417",
-        "name": "合百集团",
-        "price": 6.18,
-        "pct": 9.96,
-        "amount": 41458.0,
+        "code": "600961",
+        "name": "株冶集团",
+        "price": 16.46,
+        "pct": 7.37,
+        "amount": 91565.0,
         "turnover": 0.0,
-        "score": 30,
+        "score": 31,
         "tags": [
           "二波启动"
         ],
-        "volume_ratio": 1.41,
-        "near_high": 0.898
-      },
-      {
-        "code": "002857",
-        "name": "三晖电气",
-        "price": 16.09,
-        "pct": 6.2,
-        "amount": 10916.0,
-        "turnover": 0.0,
-        "score": 29,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 2.06,
-        "near_high": 0.84
-      },
-      {
-        "code": "002111",
-        "name": "威海广泰",
-        "price": 7.59,
-        "pct": 4.55,
-        "amount": 20712.0,
-        "turnover": 0.0,
-        "score": 29,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 3.54,
-        "near_high": 0.763
-      },
-      {
-        "code": "603112",
-        "name": "华翔股份",
-        "price": 15.85,
-        "pct": 6.3,
-        "amount": 28077.0,
-        "turnover": 0.0,
-        "score": 28,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 1.8,
-        "near_high": 0.908
-      },
-      {
-        "code": "000995",
-        "name": "皇台酒业",
-        "price": 16.94,
-        "pct": 5.55,
-        "amount": 97204.0,
-        "turnover": 0.0,
-        "score": 19,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 1.2,
-        "near_high": 0.902
-      },
-      {
-        "code": "603838",
-        "name": "四通股份",
-        "price": 12.86,
-        "pct": 10.01,
-        "amount": 810.0,
-        "turnover": 0.0,
-        "score": 18,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 0.16,
-        "near_high": 0.874
+        "volume_ratio": 2.23,
+        "near_high": 0.639
       }
     ]
   },
@@ -1420,7 +1875,7 @@
   "health": {
     "universe": 3016,
     "deep_scan": 250,
-    "records": 43,
+    "records": 83,
     "errors": [
       "Eastmoney: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
     ]
