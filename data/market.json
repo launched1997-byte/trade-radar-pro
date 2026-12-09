@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 20:30:23",
+  "updated_at": "2026-12-10 02:44:17",
   "timezone": "Asia/Shanghai",
   "market": {
     "stock_count": 3015,
@@ -10,150 +10,15 @@
   },
   "radar": {
     "lianban": [],
-    "second_wave": [
-      {
-        "code": "603019",
-        "name": "中科曙光",
-        "price": 86.15,
-        "pct": 4.23,
-        "amount": 508822.0,
-        "turnover": 0.0,
-        "score": 51,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 1.78,
-        "near_high": 1.0
-      },
-      {
-        "code": "002195",
-        "name": "岩山科技",
-        "price": 6.01,
-        "pct": 4.34,
-        "amount": 257271.0,
-        "turnover": 0.0,
-        "score": 51,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 2.92,
-        "near_high": 0.965
-      },
-      {
-        "code": "002990",
-        "name": "盛视科技",
-        "price": 37.43,
-        "pct": 4.41,
-        "amount": 116868.0,
-        "turnover": 0.0,
-        "score": 47,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 2.52,
-        "near_high": 0.613
-      },
-      {
-        "code": "002930",
-        "name": "宏川智慧",
-        "price": 7.7,
-        "pct": 1.32,
-        "amount": 22453.0,
-        "turnover": 0.0,
-        "score": 33,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 1.89,
-        "near_high": 0.801
-      }
-    ],
-    "main_rise": [
-      {
-        "code": "603019",
-        "name": "中科曙光",
-        "price": 86.15,
-        "pct": 4.23,
-        "amount": 508822.0,
-        "turnover": 0.0,
-        "score": 51,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 1.78,
-        "near_high": 1.0
-      }
-    ],
-    "trend": [
-      {
-        "code": "603019",
-        "name": "中科曙光",
-        "price": 86.15,
-        "pct": 4.23,
-        "amount": 508822.0,
-        "turnover": 0.0,
-        "score": 51,
-        "tags": [
-          "二波启动",
-          "主升趋势",
-          "放量突破"
-        ],
-        "volume_ratio": 1.78,
-        "near_high": 1.0
-      },
-      {
-        "code": "002195",
-        "name": "岩山科技",
-        "price": 6.01,
-        "pct": 4.34,
-        "amount": 257271.0,
-        "turnover": 0.0,
-        "score": 51,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 2.92,
-        "near_high": 0.965
-      },
-      {
-        "code": "002990",
-        "name": "盛视科技",
-        "price": 37.43,
-        "pct": 4.41,
-        "amount": 116868.0,
-        "turnover": 0.0,
-        "score": 47,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 2.52,
-        "near_high": 0.613
-      },
-      {
-        "code": "002930",
-        "name": "宏川智慧",
-        "price": 7.7,
-        "pct": 1.32,
-        "amount": 22453.0,
-        "turnover": 0.0,
-        "score": 33,
-        "tags": [
-          "二波启动"
-        ],
-        "volume_ratio": 1.89,
-        "near_high": 0.801
-      }
-    ]
+    "second_wave": [],
+    "main_rise": [],
+    "trend": []
   },
   "source": "Tencent",
   "health": {
     "universe": 3015,
     "deep_scan": 250,
-    "records": 4,
+    "records": 0,
     "errors": [
       "Eastmoney: ConnectionError(ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
     ]
